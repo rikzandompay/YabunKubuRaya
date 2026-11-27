@@ -32,6 +32,7 @@ PRD.md
 # ALL MARKDOWN FILES (EXCLUDED FROM GITHUB)
 # ==============================================================
 *.md
+!/README.md
 
 # ==============================================================
 # SECRETS, CREDENTIALS & API KEYS
